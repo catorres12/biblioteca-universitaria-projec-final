@@ -1,0 +1,34 @@
+Proyecto de Base de Datos: Sistema de Gestión de Biblioteca Universitaria
+
+1. Descripción de la Temática
+Base de datos relacional para la gestión integral de una biblioteca universitaria que permita administrar libros, usuarios (estudiantes y profesores), préstamos, reservas, multas y categorías de materiales bibliográficos.
+
+
+2. Situación Problemática
+Necesidad Identificada:
+La biblioteca de la Universidad Central actualmente maneja sus registros mediante archivos físicos y hojas de cálculo desorganizadas, lo que genera:
+
+Pérdida de información sobre préstamos y devoluciones
+
+Ineficiencia en la búsqueda de materiales disponibles
+
+Control inadecuado de multas por retrasos
+
+Duplicación de datos en diferentes sistemas
+
+Imposibilidad de generar reportes estadísticos confiables
+
+Dificultad para gestionar reservas de materiales populares
+
+3 Brechas que Soluciona:
+Centralización de datos: Un único repositorio confiable
+
+Automatización de procesos: Cálculo automático de multas y vencimientos
+
+Acceso en tiempo real: Consulta inmediata de disponibilidad
+
+Integridad de datos: Validación mediante restricciones y relaciones
+
+Escalabilidad: Capacidad para crecer con la institución
+
+Seguridad: Control de acceso y permisos diferenciados
